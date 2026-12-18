@@ -1,7 +1,7 @@
 ---
 name: ai-knowledge-base
 description: >-
-  Use when applying AI Knowledge Base: Structure internal wikis, help-center articles, FAQs, and RAG-ready documentation. Xây dựng kho tri thức nội bộ, tài liệu hướng dẫn và hệ thống FAQ chuẩn.
+  Use when you need to structure internal wikis, help-center articles, FAQs, and RAG-ready documentation | Kích hoạt khi cần xây dựng kho tri thức nội bộ, tài liệu hướng dẫn và hệ thống FAQ chuẩn.
 ---
 
 # AI Knowledge Base

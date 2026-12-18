@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-knowledge-base",
   "homepage": "https://github.com/vbc-official",
-  "description": "Structure internal wikis, help-center articles, FAQs, and RAG-ready documentation. Xây dựng kho tri thức nội bộ, tài liệu hướng dẫn và hệ thống FAQ chuẩn. Target: Operations, Support, Engineering / Vận hành, Hỗ trợ, Kỹ thuật.",
+  "description": "Structure internal wikis, help-center articles, FAQs, and RAG-ready documentation | Xây dựng kho tri thức nội bộ, tài liệu hướng dẫn và hệ thống FAQ chuẩn",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Wiki & taxonomy design (Thiết kế cấu trúc wiki):",
