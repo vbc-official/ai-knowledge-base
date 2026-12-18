@@ -1,14 +1,7 @@
 ---
 name: ai-knowledge-base
-description: Structure internal wikis, help-center articles, FAQs, and RAG-ready documentation. Xây dựng kho tri thức nội bộ, tài liệu hướng dẫn và hệ thống FAQ chuẩn.
-metadata:
-  title: "AI Knowledge Base"
-  group: "Global Bilingual"
-  target_users: "Operations, Support, Engineering / Vận hành, Hỗ trợ, Kỹ thuật"
-  menu_categories:
-    - "Documents"
-    - "Business"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Knowledge Base: Structure internal wikis, help-center articles, FAQs, and RAG-ready documentation. Xây dựng kho tri thức nội bộ, tài liệu hướng dẫn và hệ thống FAQ chuẩn.
 ---
 
 # AI Knowledge Base
